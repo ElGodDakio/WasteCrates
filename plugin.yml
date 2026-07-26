@@ -1,0 +1,6 @@
+name: WasteCrates
+version: 1.0.0
+api: [5.0.0]
+main: ElGodDakio\WasteCrates\Main
+
+author: ElGodDakio
