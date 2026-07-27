@@ -29,7 +29,7 @@ class EventsListener implements Listener
 
         if (CratesManager::getInstance()->isCrate($block) && CratesManager::getInstance()->isKey($block, $item)) {
             if (!in_array($player->getGamemode(), [GameMode::CREATIVE(), GameMode::SPECTATOR()])) {
-                $player->getInventory()->remove($item->setCount(1));
+                $player->getInventory()->setItemInHand($item->setCount($item->getCount() - 1));
             }
 
             $reward = CratesManager::getInstance()->spin($block);
